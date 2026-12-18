@@ -1,0 +1,10 @@
+node_modules/
+.npm/
+dist/
+.env.local
+*.log
+*.blend1
+__pycache__/
+.claude/
+# Packaged release archive; rebuild with npm run build instead.
+Hoa-Tuyen-132.zip
